@@ -1,3 +1,6 @@
+import os
+
 class Config:
-    SECRET_KEY = 'clave_secreta_123'
-    SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://root:@localhost:3306/db_reposteria'
+    SECRET_KEY = "mi_clave_secreta"
+    SQLALCHEMY_DATABASE_URI = "sqlite:///reposteria.db"
+    SQLALCHEMY_TRACK_MODIFICATIONS = False
